@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kafee | Minimalist Brews</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <style>
+      :root { --accent: #2d2d2d; --bg: #f8f9fa; }
+      body { background-color: var(--bg); font-family: 'Inter', system-ui, -apple-system, sans-serif; color: var(--accent); }
+      
+      /* Unique Glassmorphism Navbar */
+      .navbar { backdrop-filter: blur(10px); background: rgba(255, 255, 255, 0.8) !important; border-bottom: 1px solid rgba(0,0,0,0.05); }
+      
+      /* Hero / Jumbotron Refinement */
+      .hero-box { 
+        background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('assets/bg.jpg');
+        background-size: cover; background-position: center; border-radius: 24px; min-height: 400px; display: flex;
+        flex-direction: column; justify-content: center; align-items: center; padding: 40px;
+      }
+
+      /* Horizontal Scrolling Testimonials */
+      .testimonial-scroller {
+        display: flex; overflow-x: auto; gap: 1.5rem; padding: 20px 0; scrollbar-width: none; /* Firefox */
+      }
+      .testimonial-scroller::-webkit-scrollbar { display: none; /* Chrome/Safari */ }
+      .testimonial-card { min-width: 300px; flex: 0 0 auto; border: none; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.05); }
+
+      /* General Styling */
+      .card { border-radius: 16px; border: none; transition: transform 0.3s ease; }
+      .card:hover { transform: translateY(-5px); }
+      .btn-primary { background-color: var(--accent); border: none; padding: 10px 25px; border-radius: 8px; }
+      .btn-primary:hover { background-color: #000; }
+      .list-group-item { background: transparent; border-color: rgba(0,0,0,0.05); padding: 1rem 0; }
+      .form-control { border-radius: 10px; padding: 12px; border: 1px solid #e0e0e0; }
+    </style>
+  </head>
+  <body>
+
+    <nav class="navbar navbar-expand-lg sticky-top py-3">
+      <div class="container">
+        <a class="navbar-brand fw-bold border px-3 py-1 rounded-3 bg-light" href="#">Kafee</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+          <div class="navbar-nav ms-auto gap-3 align-items-center">
+            <a class="nav-link active" href="#">Home</a>
+            <a class="nav-link" href="#">Features</a>
+            <a class="nav-link" href="#">Booking</a>
+            <div class="d-flex gap-2 ms-lg-3">
+              <button class="btn btn-outline-dark btn-sm px-3">Register</button>
+              <button class="btn btn-dark btn-sm px-3">Login</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <section class="container mt-5">
+      <div class="hero-box text-white text-center shadow-lg">
+        <h1 class="display-3 fw-bold">Welcome to Kafee</h1>
+        <p class="lead opacity-75 max-width-600 mx-auto">
+          Discover the perfect blend of minimalist design and exceptional coffee.
+        </p>
+        <hr class="w-25 mx-auto my-4 opacity-25">
+        <p class="small opacity-50">Experience the difference with every cup.</p>
+      </div>
+    </section>
+
+    <section class="container my-5 py-5">
+      <h2 class="fw-bold mb-4">Our Products</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm overflow-hidden">
+            <div class="position-relative">
+              <span class="badge bg-white text-dark position-absolute top-0 start-0 m-3 shadow-sm">New</span>
+              <img src="assets/product1.jpg" class="card-img-top" style="height: 250px; object-fit: cover;" alt="Product" />
+            </div>
+            <div class="card-body p-4">
+              <p class="card-text text-muted small">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm overflow-hidden">
+            <img src="assets/product1.jpg" class="card-img-top" style="height: 250px; object-fit: cover;" alt="Product" />
+            <div class="card-body p-4">
+              <p class="card-text text-muted small">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm overflow-hidden">
+            <img src="assets/product1.jpg" class="card-img-top" style="height: 250px; object-fit: cover;" alt="Product" />
+            <div class="card-body p-4">
+              <p class="card-text text-muted small">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-white py-5 mb-5">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6">
+            <h1 class="fw-bold">Why Us?</h1>
+            <p class="text-muted">Discover why our coffee community keeps growing.</p>
+          </div>
+          <div class="col-lg-6">
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item d-flex align-items-center"><span class="me-3 opacity-50">01</span> An item</li>
+              <li class="list-group-item d-flex align-items-center"><span class="me-3 opacity-50">02</span> A second item</li>
+              <li class="list-group-item d-flex align-items-center"><span class="me-3 opacity-50">03</span> A third item</li>
+              <li class="list-group-item d-flex align-items-center"><span class="me-3 opacity-50">04</span> A fourth item</li>
+              <li class="list-group-item d-flex align-items-center"><span class="me-3 opacity-50">05</span> And a fifth one</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container mb-5">
+      <h2 class="fw-bold mb-4">Testimonials</h2>
+      <div class="testimonial-scroller">
+        <div class="card testimonial-card p-4">
+          <h5 class="fw-bold">Special title treatment</h5>
+          <p class="text-muted small">With supporting text below as a natural lead-in to additional content.</p>
+        </div>
+        <div class="card testimonial-card p-4">
+          <h5 class="fw-bold">Special title treatment</h5>
+          <p class="text-muted small">With supporting text below as a natural lead-in to additional content.</p>
+        </div>
+        <div class="card testimonial-card p-4">
+          <h5 class="fw-bold">Special title treatment</h5>
+          <p class="text-muted small">With supporting text below as a natural lead-in to additional content.</p>
+        </div>
+        <div class="card testimonial-card p-4">
+          <h5 class="fw-bold">Special title treatment</h5>
+          <p class="text-muted small">With supporting text below as a natural lead-in to additional content.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-5">
+      <div class="row justify-content-center">
+        <div class="col-lg-6 bg-white p-5 rounded-4 shadow-sm">
+          <h1 class="fw-bold mb-4">Contact Us</h1>
+          <form id="form">
+            <div class="mb-3">
+              <label for="name" class="form-label small fw-bold">Name</label>
+              <input type="text" class="form-control" id="name" placeholder="Enter your name" />
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label small fw-bold">Email address</label>
+              <input type="email" class="form-control" id="email" placeholder="Enter your email" />
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label small fw-bold">Message</label>
+              <textarea class="form-control" id="message" rows="3" placeholder="Enter your message"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary w-100" onclick="formSubmitted(event)">Submit</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <div class="alert alert-dark fixed-top w-auto mx-auto mt-4 d-none shadow-lg border-0" id="myalert" role="alert" style="max-width: 400px; z-index: 2000;">
+      Terima kasih telah menghubungi kami
+    </div>
+
+    <footer class="text-center py-5 border-top bg-white">
+      <p class="text-muted small mb-0">&copy; 2023 Kafee. All rights reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      function formSubmitted(event) {
+        event.preventDefault();
+        const alert = document.getElementById("myalert");
+        alert.classList.remove("d-none");
+        setTimeout(() => alert.classList.add("d-none"), 3000);
+      }
+    </script>
+  </body>
+</html>
